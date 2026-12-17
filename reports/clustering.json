@@ -1,0 +1,96 @@
+{
+  "input_sha256": "4ddf83dd154ee23bb2374a2bbc1aa56d537ef7ad5114c2f162078756542fe1a2",
+  "rows": 10000,
+  "features": [
+    "age",
+    "annual_income",
+    "spending_score",
+    "debt_ratio",
+    "credit_card_count",
+    "overdue_count_6m"
+  ],
+  "k": 2,
+  "scores": [
+    {
+      "k": 2,
+      "inertia": 52274.24482338998,
+      "silhouette": 0.1378734789597159
+    },
+    {
+      "k": 3,
+      "inertia": 47231.89028541198,
+      "silhouette": 0.12469126350612203
+    },
+    {
+      "k": 4,
+      "inertia": 43140.456296806144,
+      "silhouette": 0.12703895450005304
+    },
+    {
+      "k": 5,
+      "inertia": 39830.627032965946,
+      "silhouette": 0.13025152632415607
+    },
+    {
+      "k": 6,
+      "inertia": 37296.417304386836,
+      "silhouette": 0.13404685947618852
+    },
+    {
+      "k": 7,
+      "inertia": 35279.32121130663,
+      "silhouette": 0.13370131740609734
+    },
+    {
+      "k": 8,
+      "inertia": 33690.80726927059,
+      "silhouette": 0.13249083123979105
+    }
+  ],
+  "pca_variance": [
+    0.1747475812833286,
+    0.17132829253633705
+  ],
+  "profiles": [
+    {
+      "cluster": 0,
+      "count": 3931,
+      "mean": {
+        "age": 44.80742813533452,
+        "annual_income": 5054.322818621216,
+        "spending_score": 50.49020605443907,
+        "debt_ratio": 0.5063825998473671,
+        "credit_card_count": 5.048333757313661,
+        "overdue_count_6m": 1.2872042737216993
+      },
+      "median": {
+        "age": 45.0,
+        "annual_income": 5024.0,
+        "spending_score": 51.0,
+        "debt_ratio": 0.51,
+        "credit_card_count": 5.0,
+        "overdue_count_6m": 1.0
+      }
+    },
+    {
+      "cluster": 1,
+      "count": 6069,
+      "mean": {
+        "age": 44.49925852694019,
+        "annual_income": 5020.146646894052,
+        "spending_score": 49.47520184544406,
+        "debt_ratio": 0.49802603394298894,
+        "credit_card_count": 4.998517053880375,
+        "overdue_count_6m": 0.0
+      },
+      "median": {
+        "age": 44.0,
+        "annual_income": 4969.0,
+        "spending_score": 49.0,
+        "debt_ratio": 0.5,
+        "credit_card_count": 5.0,
+        "overdue_count_6m": 0.0
+      }
+    }
+  ]
+}

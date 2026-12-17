@@ -1,0 +1,80 @@
+{
+  "input_sha256": "4ddf83dd154ee23bb2374a2bbc1aa56d537ef7ad5114c2f162078756542fe1a2",
+  "model_sha256": "7cb3274fbf3e4ebf8f550a8da097328c7bca9c44143602ccb7cea4cf507795bc",
+  "holdout_rows": 2000,
+  "max_additivity_error": 1.0658141036401503e-14,
+  "importance": {
+    "annual_income": 0.24323408987508774,
+    "overdue_count_6m": 0.14957287151899532,
+    "debt_ratio": 0.11888993803051437,
+    "spending_score": 0.018616009258866167,
+    "age": 0.01565910991259742,
+    "credit_card_count": 0.01046356910290959
+  },
+  "cases": [
+    {
+      "case": "low_risk",
+      "synthetic_row": 6,
+      "probability": 0.0,
+      "baseline": 0.49948,
+      "values": {
+        "age": 43.0,
+        "annual_income": 4738.0,
+        "spending_score": 28.0,
+        "debt_ratio": 0.18,
+        "credit_card_count": 9.0,
+        "overdue_count_6m": 0.0
+      },
+      "contributions": {
+        "age": -0.00862820312968031,
+        "annual_income": -0.12724626743357204,
+        "spending_score": -0.018420828915088137,
+        "debt_ratio": -0.16292887260827524,
+        "credit_card_count": -0.012242472673084114,
+        "overdue_count_6m": -0.17001335524029795
+      }
+    },
+    {
+      "case": "high_risk",
+      "synthetic_row": 1035,
+      "probability": 0.9224112554112555,
+      "baseline": 0.49948,
+      "values": {
+        "age": 32.0,
+        "annual_income": 4000.0,
+        "spending_score": 39.0,
+        "debt_ratio": 0.94,
+        "credit_card_count": 9.0,
+        "overdue_count_6m": 2.0
+      },
+      "contributions": {
+        "age": -0.01626899848084022,
+        "annual_income": 0.019036570107057532,
+        "spending_score": -9.752168544228517e-05,
+        "debt_ratio": 0.14701449679460474,
+        "credit_card_count": -0.013373552913957466,
+        "overdue_count_6m": 0.28662026158983306
+      }
+    }
+  ],
+  "trends": {
+    "annual_income": {
+      "lower_quartile": 3654.75,
+      "upper_quartile": 6375.25,
+      "lower_mean": 0.17556579165992736,
+      "upper_mean": -0.37391045878688967
+    },
+    "overdue_count_6m": {
+      "lower_quartile": 0.0,
+      "upper_quartile": 1.0,
+      "lower_mean": -0.18149523216139055,
+      "upper_mean": 0.10024797153649413
+    },
+    "debt_ratio": {
+      "lower_quartile": 0.25,
+      "upper_quartile": 0.76,
+      "lower_mean": -0.18235017609172705,
+      "upper_mean": 0.11181764735387426
+    }
+  }
+}
