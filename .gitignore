@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Original synthetic data and locally trained model
+/data/
+*.csv
+*.pkl
